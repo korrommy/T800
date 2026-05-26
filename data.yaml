@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Hat']
+
+roboflow:
+  workspace: uf-ter-boom
+  project: wyuikj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/uf-ter-boom/wyuikj/dataset/1
